@@ -13,9 +13,9 @@ The library can also be used directly in a C/C++ project, however the API is ver
 The C++ interface class for the RehaMove3 is a high level abstraction of the low level library API.
 The design and workflow are optimised for the Simulink block use case. Nevertheless, the interface class can also be used in own applications, provided the license conditions are met.
 
-See the [developer documentation] for more details.
+See the [developer documentation](../DeveloperDocumentation) for more details.
 
 ### Matlab/Simulink Block
 The Simulink block for the RehaMove3 is intended to be used in conjunction with a [Simulink Soft-Realtime-Target](https://github.com/worldwidemv/SimulinkToolchain), based on the Simulink _Embedded Coder_ toolbox.
 
-The block is intended for end-users / students, with it's full [documentation available **here**](enduser_docu).
+The block is intended for end-users / students, with it's full [documentation available **here**](../EnduserDocumentation).
