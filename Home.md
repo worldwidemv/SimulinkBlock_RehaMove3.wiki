@@ -3,6 +3,7 @@ May it be useful to someone ....
 
 **The interface consists of three parts:**
 
+![Block Overview](https://github.com/worldwidemv/SimulinkBlock_RehaMove3/blob/master/html/block_RehaMove3/Block_Overview.png)
 
 ### 1. The Hasomed GmbH [ScienceMode](https://www.rehamove.com/what-is-rehamove/science-mode.html) Protocol Library
 This library is developed directly by the Hasomed Gmbh and performs the actual communication with the device. Consequently, the library is the basis of every thing else and must be downloaded from the [Hasomed website](https://www.rehamove.com/what-is-rehamove/science-mode.html) prior to the toolbox installation.
